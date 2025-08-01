@@ -1,5 +1,4 @@
-
-
+// jika aku memiliki 10000 nyawa, izinkan aku untuk mencintai mu di setiap kehidupanku
 #include <iostream>
 #include <thread> 
 #include <chrono> 
