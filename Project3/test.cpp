@@ -1,4 +1,6 @@
 // jika aku memiliki 10000 nyawa, izinkan aku untuk mencintai mu di setiap kehidupanku
+
+
 #include <iostream>
 #include <thread> 
 #include <chrono> 
@@ -6,7 +8,8 @@
 
 
 using namespace std;
-void try_this(string s) {
+void try_this(string s)
+{
 	int mengetik = 30;
 	for (char c : s) {
 		cout << c << flush;
@@ -14,25 +17,49 @@ void try_this(string s) {
 	}
 }
 
+void accept(string a)
+{
+	if (a == "mau") {
+		string j = "yakin??\n";
+		try_this(j);
+		string m;
+		cin >> m;
+		if (m == "iya") {
+			string k = "okei.. \n";
+			try_this(k);
+		}
+	} else if (a == "gamau") {
+		string j = "kamu yakin taa?? ";
+		try_this(j);
+		string m;
+		cin >> m;
+		if (m == "iya") {
+			string k = "ih pls mauu ";
+			try_this(k);
+			string h;
+			cin >> h;
+			if (h == "mau") {
+				string z = "yayyyy oki!! \n";
+				try_this(z);
+			}
+		}
+	}
+
+}
+
+
 int main()
 {
-	char c;
+	string c;
 	string a = "Aku mau ngomong sesuatu...\n";
-	string b = "Kamu mau lihat??... ";
+	string b = "Kamu mau lihat??... (jawab pakai mau / gamau) ";
 
 	try_this(a);
 	try_this(b);
-	
+
 	cin >> c;
-	if (c == 'mau') {
-		string j = "yakin??";
-		try_this(j);
-		char m;
-		cin >> m;
-		if (m == 'iya') {
-			
-		}
-	}
+	accept(c);
+
 	string s = "\nHai, ini nyontek dari google dan ternyata bisa jadi aku makin ngerasa pede\n";
 	string n = "aku cuman pengen bilang kalau misalnya aku sayang sam akmau dan aku ngerasa kalau sekedar ini ga cukup\n";
 	string p = "happy national girlfriend day aku bener bener sayang sama kamu dan kalau masa lalu aku ketemu aku kaya gini\n";
@@ -59,4 +86,3 @@ int main()
 	cin.get();
 	return 0;
 }
-
